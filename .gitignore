@@ -1,0 +1,26 @@
+# Virtual environment
+.venv/
+
+# Student output (each student generates their own)
+student_output/
+
+# Progress tracking
+.progress.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Delta table logs
+_delta_log/
+
+# OS
+.DS_Store
+Thumbs.db
