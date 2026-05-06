@@ -1,0 +1,5 @@
+region,order_count,unique_customers,unique_products
+East,134,25,30
+West,132,25,30
+South,124,25,30
+North,110,25,27

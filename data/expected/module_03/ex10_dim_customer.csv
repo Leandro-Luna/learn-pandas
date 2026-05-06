@@ -1,0 +1,26 @@
+customer_key,customer_id,name,email,country
+1,1,Alice Johnson,alice@example.com,USA
+2,2,Bruno Silva,bruno@example.com,Brazil
+3,3,Carlos Mendez,carlos@example.com,Mexico
+4,4,Diana Chen,diana@example.com,Canada
+5,5,Elena Popov,elena@example.com,Germany
+6,6,Frank Weber,frank@example.com,Germany
+7,7,Gabriela Costa,gabriela@example.com,Brazil
+8,8,Hiroshi Tanaka,hiroshi@example.com,Japan
+9,9,Isla Murphy,isla@example.com,Ireland
+10,10,Jorge Ramirez,jorge@example.com,Mexico
+11,11,Karen Lee,karen@example.com,USA
+12,12,Luis Fernandez,luis@example.com,Brazil
+13,13,Maria Santos,maria@example.com,Brazil
+14,14,Nathan Brown,nathan@example.com,Canada
+15,15,Olivia Smith,olivia@example.com,USA
+16,16,Pedro Oliveira,pedro@example.com,Brazil
+17,17,Quinn Davis,quinn@example.com,USA
+18,18,Rosa Martinez,rosa@example.com,Mexico
+19,19,Sven Eriksson,sven@example.com,Germany
+20,20,Tomoko Yamamoto,tomoko@example.com,Japan
+21,21,Umar Patel,umar@example.com,Canada
+22,22,Vera Nowak,vera@example.com,Germany
+23,23,William Taylor,william@example.com,USA
+24,24,Ximena Lopez,ximena@example.com,Mexico
+25,25,Yuki Sato,yuki@example.com,Japan

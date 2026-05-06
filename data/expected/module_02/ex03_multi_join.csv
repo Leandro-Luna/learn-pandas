@@ -1,0 +1,501 @@
+order_id,customer_name,country,product_name,category,quantity,price,revenue
+119,Carlos Mendez,Mexico,Drawing Tablet,Electronics,5,199.99,999.95
+411,Gabriela Costa,Brazil,Drawing Tablet,Electronics,5,199.99,999.95
+303,Jorge Ramirez,Mexico,Drawing Tablet,Electronics,3,199.99,599.97
+305,Vera Nowak,Germany,External SSD 1TB,Electronics,5,109.99,549.9499999999999
+247,Bruno Silva,Brazil,External SSD 1TB,Electronics,5,109.99,549.9499999999999
+164,Sven Eriksson,Germany,External SSD 1TB,Electronics,5,109.99,549.9499999999999
+118,Rosa Martinez,Mexico,Mechanical Keyboard,Electronics,5,89.99,449.95
+237,Alice Johnson,USA,Mechanical Keyboard,Electronics,5,89.99,449.95
+363,Frank Weber,Germany,External SSD 1TB,Electronics,4,109.99,439.96
+455,Rosa Martinez,Mexico,External SSD 1TB,Electronics,4,109.99,439.96
+108,Yuki Sato,Japan,External SSD 1TB,Electronics,4,109.99,439.96
+341,Hiroshi Tanaka,Japan,Drawing Tablet,Electronics,2,199.99,399.98
+207,Ximena Lopez,Mexico,Drawing Tablet,Electronics,2,199.99,399.98
+172,Tomoko Yamamoto,Japan,Drawing Tablet,Electronics,2,199.99,399.98
+261,Gabriela Costa,Brazil,Drawing Tablet,Electronics,2,199.99,399.98
+133,Hiroshi Tanaka,Japan,Drawing Tablet,Electronics,2,199.99,399.98
+103,Yuki Sato,Japan,Drawing Tablet,Electronics,2,199.99,399.98
+497,Tomoko Yamamoto,Japan,Drawing Tablet,Electronics,2,199.99,399.98
+131,Rosa Martinez,Mexico,Drawing Tablet,Electronics,2,199.99,399.98
+72,Luis Fernandez,Brazil,Drawing Tablet,Electronics,2,199.99,399.98
+465,Karen Lee,USA,Headphones,Electronics,5,74.99,374.95
+304,Hiroshi Tanaka,Japan,Headphones,Electronics,5,74.99,374.95
+331,Yuki Sato,Japan,Mechanical Keyboard,Electronics,4,89.99,359.96
+464,Yuki Sato,Japan,External SSD 1TB,Electronics,3,109.99,329.96999999999997
+459,Hiroshi Tanaka,Japan,Headphones,Electronics,4,74.99,299.96
+194,William Taylor,USA,Headphones,Electronics,4,74.99,299.96
+236,Tomoko Yamamoto,Japan,Mechanical Keyboard,Electronics,3,89.99,269.96999999999997
+448,Diana Chen,Canada,Mechanical Keyboard,Electronics,3,89.99,269.96999999999997
+406,Rosa Martinez,Mexico,Webcam HD,Electronics,4,59.99,239.96
+9,Rosa Martinez,Mexico,Headphones,Electronics,3,74.99,224.96999999999997
+181,Ximena Lopez,Mexico,Headphones,Electronics,3,74.99,224.96999999999997
+401,Yuki Sato,Japan,Headphones,Electronics,3,74.99,224.96999999999997
+176,Diana Chen,Canada,Laptop Stand,Electronics,4,55.0,220.0
+258,Yuki Sato,Japan,External SSD 1TB,Electronics,2,109.99,219.98
+255,Elena Popov,Germany,External SSD 1TB,Electronics,2,109.99,219.98
+240,Umar Patel,Canada,External SSD 1TB,Electronics,2,109.99,219.98
+366,Yuki Sato,Japan,External SSD 1TB,Electronics,2,109.99,219.98
+268,Karen Lee,USA,External SSD 1TB,Electronics,2,109.99,219.98
+58,Olivia Smith,USA,Ergonomic Chair Pad,Accessories,5,42.0,210.0
+424,Olivia Smith,USA,Drawing Tablet,Electronics,1,199.99,199.99
+16,Yuki Sato,Japan,Drawing Tablet,Electronics,1,199.99,199.99
+165,Yuki Sato,Japan,Drawing Tablet,Electronics,1,199.99,199.99
+343,Olivia Smith,USA,Drawing Tablet,Electronics,1,199.99,199.99
+346,Isla Murphy,Ireland,Drawing Tablet,Electronics,1,199.99,199.99
+486,Umar Patel,Canada,Drawing Tablet,Electronics,1,199.99,199.99
+122,Isla Murphy,Ireland,Drawing Tablet,Electronics,1,199.99,199.99
+436,Pedro Oliveira,Brazil,USB-C Hub,Electronics,4,45.0,180.0
+433,Luis Fernandez,Brazil,USB-C Hub,Electronics,4,45.0,180.0
+267,Ximena Lopez,Mexico,Mechanical Keyboard,Electronics,2,89.99,179.98
+323,Pedro Oliveira,Brazil,Mechanical Keyboard,Electronics,2,89.99,179.98
+153,Tomoko Yamamoto,Japan,Mechanical Keyboard,Electronics,2,89.99,179.98
+52,Bruno Silva,Brazil,Mechanical Keyboard,Electronics,2,89.99,179.98
+5,Sven Eriksson,Germany,Webcam HD,Electronics,3,59.99,179.97
+25,Yuki Sato,Japan,Webcam HD,Electronics,3,59.99,179.97
+498,Umar Patel,Canada,Webcam HD,Electronics,3,59.99,179.97
+405,Umar Patel,Canada,Webcam HD,Electronics,3,59.99,179.97
+117,Nathan Brown,Canada,Webcam HD,Electronics,3,59.99,179.97
+352,Hiroshi Tanaka,Japan,Monitor Stand,Accessories,5,35.5,177.5
+197,Carlos Mendez,Mexico,Ergonomic Chair Pad,Accessories,4,42.0,168.0
+387,Elena Popov,Germany,Ergonomic Chair Pad,Accessories,4,42.0,168.0
+270,Tomoko Yamamoto,Japan,Laptop Stand,Electronics,3,55.0,165.0
+85,Carlos Mendez,Mexico,Bluetooth Speaker,Electronics,4,39.99,159.96
+295,Ximena Lopez,Mexico,Bluetooth Speaker,Electronics,4,39.99,159.96
+221,Luis Fernandez,Brazil,Bluetooth Speaker,Electronics,4,39.99,159.96
+441,Bruno Silva,Brazil,Headphones,Electronics,2,74.99,149.98
+367,Rosa Martinez,Mexico,Headphones,Electronics,2,74.99,149.98
+241,Quinn Davis,USA,Headphones,Electronics,2,74.99,149.98
+492,Karen Lee,USA,Wireless Mouse,Electronics,5,29.99,149.95
+242,William Taylor,USA,Monitor Stand,Accessories,4,35.5,142.0
+460,Rosa Martinez,Mexico,Desk Organizer,Accessories,5,27.5,137.5
+140,Luis Fernandez,Brazil,Desk Organizer,Accessories,5,27.5,137.5
+193,Carlos Mendez,Mexico,Desk Organizer,Accessories,5,27.5,137.5
+37,Alice Johnson,USA,USB-C Hub,Electronics,3,45.0,135.0
+472,Alice Johnson,USA,Webcam HD,Electronics,2,59.99,119.98
+154,Gabriela Costa,Brazil,Webcam HD,Electronics,2,59.99,119.98
+340,Tomoko Yamamoto,Japan,Bluetooth Speaker,Electronics,3,39.99,119.97
+453,Yuki Sato,Japan,Bluetooth Speaker,Electronics,3,39.99,119.97
+109,Pedro Oliveira,Brazil,Wireless Mouse,Electronics,4,29.99,119.96
+199,Vera Nowak,Germany,Wireless Mouse,Electronics,4,29.99,119.96
+188,Elena Popov,Germany,Desk Organizer,Accessories,4,27.5,110.0
+332,Luis Fernandez,Brazil,Desk Organizer,Accessories,4,27.5,110.0
+178,Hiroshi Tanaka,Japan,Laptop Stand,Electronics,2,55.0,110.0
+171,Rosa Martinez,Mexico,Laptop Stand,Electronics,2,55.0,110.0
+369,Frank Weber,Germany,Laptop Stand,Electronics,2,55.0,110.0
+107,Rosa Martinez,Mexico,Laptop Stand,Electronics,2,55.0,110.0
+357,Olivia Smith,USA,Laptop Stand,Electronics,2,55.0,110.0
+280,Isla Murphy,Ireland,External SSD 1TB,Electronics,1,109.99,109.99
+123,Diana Chen,Canada,External SSD 1TB,Electronics,1,109.99,109.99
+147,Alice Johnson,USA,External SSD 1TB,Electronics,1,109.99,109.99
+203,Luis Fernandez,Brazil,External SSD 1TB,Electronics,1,109.99,109.99
+425,Ximena Lopez,Mexico,External SSD 1TB,Electronics,1,109.99,109.99
+234,Quinn Davis,USA,Monitor Stand,Accessories,3,35.5,106.5
+466,Ximena Lopez,Mexico,Monitor Stand,Accessories,3,35.5,106.5
+414,Frank Weber,Germany,Desk Mat,Accessories,4,24.99,99.96
+73,Elena Popov,Germany,Desk Mat,Accessories,4,24.99,99.96
+428,Umar Patel,Canada,Desk Mat,Accessories,4,24.99,99.96
+359,Quinn Davis,USA,Desk Mat,Accessories,4,24.99,99.96
+246,Carlos Mendez,Mexico,USB-C Hub,Electronics,2,45.0,90.0
+95,Yuki Sato,Japan,USB-C Hub,Electronics,2,45.0,90.0
+350,William Taylor,USA,USB-C Hub,Electronics,2,45.0,90.0
+462,Luis Fernandez,Brazil,USB-C Hub,Electronics,2,45.0,90.0
+218,Umar Patel,Canada,USB-C Hub,Electronics,2,45.0,90.0
+281,Olivia Smith,USA,Mechanical Keyboard,Electronics,1,89.99,89.99
+496,Luis Fernandez,Brazil,Mechanical Keyboard,Electronics,1,89.99,89.99
+94,Alice Johnson,USA,Mechanical Keyboard,Electronics,1,89.99,89.99
+263,Jorge Ramirez,Mexico,Mechanical Keyboard,Electronics,1,89.99,89.99
+378,Luis Fernandez,Brazil,Mechanical Keyboard,Electronics,1,89.99,89.99
+148,Frank Weber,Germany,Mechanical Keyboard,Electronics,1,89.99,89.99
+307,Tomoko Yamamoto,Japan,Desk Lamp,Accessories,4,22.0,88.0
+222,Ximena Lopez,Mexico,Desk Lamp,Accessories,4,22.0,88.0
+319,Pedro Oliveira,Brazil,Ergonomic Chair Pad,Accessories,2,42.0,84.0
+450,Olivia Smith,USA,Ergonomic Chair Pad,Accessories,2,42.0,84.0
+282,Carlos Mendez,Mexico,Ergonomic Chair Pad,Accessories,2,42.0,84.0
+90,Gabriela Costa,Brazil,Desk Organizer,Accessories,3,27.5,82.5
+430,Luis Fernandez,Brazil,Desk Organizer,Accessories,3,27.5,82.5
+384,Luis Fernandez,Brazil,Wrist Rest,Accessories,5,16.0,80.0
+98,Frank Weber,Germany,Wrist Rest,Accessories,5,16.0,80.0
+64,Gabriela Costa,Brazil,Bluetooth Speaker,Electronics,2,39.99,79.98
+100,Olivia Smith,USA,Bluetooth Speaker,Electronics,2,39.99,79.98
+482,William Taylor,USA,Bluetooth Speaker,Electronics,2,39.99,79.98
+139,Jorge Ramirez,Mexico,Bluetooth Speaker,Electronics,2,39.99,79.98
+403,Sven Eriksson,Germany,Bluetooth Speaker,Electronics,2,39.99,79.98
+383,Tomoko Yamamoto,Japan,Bluetooth Speaker,Electronics,2,39.99,79.98
+262,Jorge Ramirez,Mexico,Bluetooth Speaker,Electronics,2,39.99,79.98
+379,Umar Patel,Canada,Bluetooth Speaker,Electronics,2,39.99,79.98
+463,Maria Santos,Brazil,Bluetooth Speaker,Electronics,2,39.99,79.98
+144,Gabriela Costa,Brazil,Headphones,Electronics,1,74.99,74.99
+60,Luis Fernandez,Brazil,Headphones,Electronics,1,74.99,74.99
+269,Nathan Brown,Canada,Headphones,Electronics,1,74.99,74.99
+404,Elena Popov,Germany,Headphones,Electronics,1,74.99,74.99
+452,Quinn Davis,USA,Headphones,Electronics,1,74.99,74.99
+336,Vera Nowak,Germany,Headphones,Electronics,1,74.99,74.99
+195,Bruno Silva,Brazil,Headphones,Electronics,1,74.99,74.99
+468,Yuki Sato,Japan,Headphones,Electronics,1,74.99,74.99
+150,Sven Eriksson,Germany,Headphones,Electronics,1,74.99,74.99
+49,Isla Murphy,Ireland,Desk Mat,Accessories,3,24.99,74.97
+99,Hiroshi Tanaka,Japan,Desk Mat,Accessories,3,24.99,74.97
+412,Bruno Silva,Brazil,Desk Mat,Accessories,3,24.99,74.97
+180,Nathan Brown,Canada,Mouse Pad XL,Accessories,4,18.0,72.0
+132,Isla Murphy,Ireland,Mouse Pad XL,Accessories,4,18.0,72.0
+297,Gabriela Costa,Brazil,Mouse Pad XL,Accessories,4,18.0,72.0
+187,Olivia Smith,USA,Monitor Stand,Accessories,2,35.5,71.0
+495,Ximena Lopez,Mexico,Desk Lamp,Accessories,3,22.0,66.0
+230,Yuki Sato,Japan,Desk Lamp,Accessories,3,22.0,66.0
+225,Rosa Martinez,Mexico,USB Flash Drive 64GB,Electronics,5,12.99,64.95
+141,Olivia Smith,USA,Webcam HD,Electronics,1,59.99,59.99
+253,William Taylor,USA,Webcam HD,Electronics,1,59.99,59.99
+223,Nathan Brown,Canada,Webcam HD,Electronics,1,59.99,59.99
+63,Elena Popov,Germany,Webcam HD,Electronics,1,59.99,59.99
+62,Elena Popov,Germany,Webcam HD,Electronics,1,59.99,59.99
+480,Alice Johnson,USA,Wireless Mouse,Electronics,2,29.99,59.98
+265,Diana Chen,Canada,Wireless Mouse,Electronics,2,29.99,59.98
+157,Jorge Ramirez,Mexico,Phone Holder,Accessories,4,14.5,58.0
+146,Jorge Ramirez,Mexico,Phone Holder,Accessories,4,14.5,58.0
+347,Jorge Ramirez,Mexico,Phone Holder,Accessories,4,14.5,58.0
+102,Pedro Oliveira,Brazil,Laptop Stand,Electronics,1,55.0,55.0
+435,Quinn Davis,USA,Laptop Stand,Electronics,1,55.0,55.0
+279,Elena Popov,Germany,Laptop Stand,Electronics,1,55.0,55.0
+285,Bruno Silva,Brazil,Laptop Stand,Electronics,1,55.0,55.0
+260,Vera Nowak,Germany,Desk Organizer,Accessories,2,27.5,55.0
+111,Isla Murphy,Ireland,Desk Organizer,Accessories,2,27.5,55.0
+479,Quinn Davis,USA,Laptop Stand,Electronics,1,55.0,55.0
+328,Yuki Sato,Japan,Laptop Stand,Electronics,1,55.0,55.0
+391,Diana Chen,Canada,Desk Organizer,Accessories,2,27.5,55.0
+151,Yuki Sato,Japan,Desk Organizer,Accessories,2,27.5,55.0
+410,Frank Weber,Germany,Desk Organizer,Accessories,2,27.5,55.0
+196,Quinn Davis,USA,Desk Organizer,Accessories,2,27.5,55.0
+201,Umar Patel,Canada,Desk Organizer,Accessories,2,27.5,55.0
+166,Sven Eriksson,Germany,Desk Organizer,Accessories,2,27.5,55.0
+43,Ximena Lopez,Mexico,Mouse Pad XL,Accessories,3,18.0,54.0
+65,Isla Murphy,Ireland,USB Flash Drive 64GB,Electronics,4,12.99,51.96
+248,Nathan Brown,Canada,Cable Organizer,Accessories,4,12.99,51.96
+217,Tomoko Yamamoto,Japan,USB Flash Drive 64GB,Electronics,4,12.99,51.96
+15,Isla Murphy,Ireland,Desk Mat,Accessories,2,24.99,49.98
+13,William Taylor,USA,Desk Mat,Accessories,2,24.99,49.98
+291,Vera Nowak,Germany,Desk Mat,Accessories,2,24.99,49.98
+152,Olivia Smith,USA,Desk Mat,Accessories,2,24.99,49.98
+283,Rosa Martinez,Mexico,Wrist Rest,Accessories,3,16.0,48.0
+158,Isla Murphy,Ireland,Wrist Rest,Accessories,3,16.0,48.0
+105,Rosa Martinez,Mexico,USB-C Hub,Electronics,1,45.0,45.0
+382,Jorge Ramirez,Mexico,USB-C Hub,Electronics,1,45.0,45.0
+169,Olivia Smith,USA,USB-C Hub,Electronics,1,45.0,45.0
+138,Alice Johnson,USA,USB-C Hub,Electronics,1,45.0,45.0
+155,Rosa Martinez,Mexico,USB-C Hub,Electronics,1,45.0,45.0
+17,Isla Murphy,Ireland,USB-C Hub,Electronics,1,45.0,45.0
+92,Vera Nowak,Germany,USB-C Hub,Electronics,1,45.0,45.0
+365,Alice Johnson,USA,USB-C Hub,Electronics,1,45.0,45.0
+484,Maria Santos,Brazil,USB-C Hub,Electronics,1,45.0,45.0
+10,William Taylor,USA,USB-C Hub,Electronics,1,45.0,45.0
+36,Hiroshi Tanaka,Japan,USB-C Hub,Electronics,1,45.0,45.0
+356,Sven Eriksson,Germany,USB-C Hub,Electronics,1,45.0,45.0
+245,Luis Fernandez,Brazil,Desk Lamp,Accessories,2,22.0,44.0
+499,Luis Fernandez,Brazil,Binder Set,Office Supplies,4,11.0,44.0
+70,Rosa Martinez,Mexico,Desk Lamp,Accessories,2,22.0,44.0
+308,Luis Fernandez,Brazil,Binder Set,Office Supplies,4,11.0,44.0
+316,Elena Popov,Germany,Binder Set,Office Supplies,4,11.0,44.0
+402,Luis Fernandez,Brazil,Binder Set,Office Supplies,4,11.0,44.0
+429,Hiroshi Tanaka,Japan,Desk Lamp,Accessories,2,22.0,44.0
+231,Elena Popov,Germany,Desk Lamp,Accessories,2,22.0,44.0
+250,Gabriela Costa,Brazil,Desk Lamp,Accessories,2,22.0,44.0
+362,Isla Murphy,Ireland,Desk Lamp,Accessories,2,22.0,44.0
+354,Rosa Martinez,Mexico,Desk Lamp,Accessories,2,22.0,44.0
+351,Frank Weber,Germany,Phone Holder,Accessories,3,14.5,43.5
+314,Pedro Oliveira,Brazil,Phone Holder,Accessories,3,14.5,43.5
+355,Maria Santos,Brazil,Phone Holder,Accessories,3,14.5,43.5
+51,Jorge Ramirez,Mexico,Pen Set (10-pack),Office Supplies,5,8.5,42.5
+226,Isla Murphy,Ireland,Pen Set (10-pack),Office Supplies,5,8.5,42.5
+239,Karen Lee,USA,Ergonomic Chair Pad,Accessories,1,42.0,42.0
+163,Karen Lee,USA,Ergonomic Chair Pad,Accessories,1,42.0,42.0
+416,Sven Eriksson,Germany,Ergonomic Chair Pad,Accessories,1,42.0,42.0
+259,Yuki Sato,Japan,Ergonomic Chair Pad,Accessories,1,42.0,42.0
+55,Bruno Silva,Brazil,Ergonomic Chair Pad,Accessories,1,42.0,42.0
+300,Yuki Sato,Japan,Ergonomic Chair Pad,Accessories,1,42.0,42.0
+249,Jorge Ramirez,Mexico,Ergonomic Chair Pad,Accessories,1,42.0,42.0
+342,Bruno Silva,Brazil,Ergonomic Chair Pad,Accessories,1,42.0,42.0
+474,Umar Patel,Canada,Bluetooth Speaker,Electronics,1,39.99,39.99
+500,Sven Eriksson,Germany,Bluetooth Speaker,Electronics,1,39.99,39.99
+293,William Taylor,USA,Bluetooth Speaker,Electronics,1,39.99,39.99
+426,Bruno Silva,Brazil,Bluetooth Speaker,Electronics,1,39.99,39.99
+121,Pedro Oliveira,Brazil,Bluetooth Speaker,Electronics,1,39.99,39.99
+292,Sven Eriksson,Germany,Bluetooth Speaker,Electronics,1,39.99,39.99
+91,Olivia Smith,USA,Bluetooth Speaker,Electronics,1,39.99,39.99
+376,Olivia Smith,USA,Screen Cleaner,Accessories,4,9.99,39.96
+278,Umar Patel,Canada,Printer Paper (500),Office Supplies,5,7.99,39.95
+42,Vera Nowak,Germany,Printer Paper (500),Office Supplies,5,7.99,39.95
+67,Elena Popov,Germany,Printer Paper (500),Office Supplies,5,7.99,39.95
+338,Isla Murphy,Ireland,Printer Paper (500),Office Supplies,5,7.99,39.95
+274,Gabriela Costa,Brazil,USB Flash Drive 64GB,Electronics,3,12.99,38.97
+97,Alice Johnson,USA,USB Flash Drive 64GB,Electronics,3,12.99,38.97
+191,William Taylor,USA,USB Flash Drive 64GB,Electronics,3,12.99,38.97
+324,Alice Johnson,USA,Cable Organizer,Accessories,3,12.99,38.97
+24,Rosa Martinez,Mexico,File Folders (20),Office Supplies,4,9.25,37.0
+413,Ximena Lopez,Mexico,File Folders (20),Office Supplies,4,9.25,37.0
+415,Ximena Lopez,Mexico,File Folders (20),Office Supplies,4,9.25,37.0
+189,Isla Murphy,Ireland,Mouse Pad XL,Accessories,2,18.0,36.0
+344,Maria Santos,Brazil,Mouse Pad XL,Accessories,2,18.0,36.0
+399,Rosa Martinez,Mexico,Mouse Pad XL,Accessories,2,18.0,36.0
+395,Olivia Smith,USA,Mouse Pad XL,Accessories,2,18.0,36.0
+46,Rosa Martinez,Mexico,Monitor Stand,Accessories,1,35.5,35.5
+220,Pedro Oliveira,Brazil,Monitor Stand,Accessories,1,35.5,35.5
+174,Pedro Oliveira,Brazil,Monitor Stand,Accessories,1,35.5,35.5
+76,William Taylor,USA,Monitor Stand,Accessories,1,35.5,35.5
+444,Luis Fernandez,Brazil,Monitor Stand,Accessories,1,35.5,35.5
+83,Quinn Davis,USA,Monitor Stand,Accessories,1,35.5,35.5
+244,Ximena Lopez,Mexico,Monitor Stand,Accessories,1,35.5,35.5
+1,Umar Patel,Canada,Monitor Stand,Accessories,1,35.5,35.5
+185,Maria Santos,Brazil,Whiteboard Markers,Office Supplies,5,6.75,33.75
+266,Maria Santos,Brazil,Binder Set,Office Supplies,3,11.0,33.0
+110,Nathan Brown,Canada,Binder Set,Office Supplies,3,11.0,33.0
+14,Frank Weber,Germany,Binder Set,Office Supplies,3,11.0,33.0
+112,Vera Nowak,Germany,Wrist Rest,Accessories,2,16.0,32.0
+318,Umar Patel,Canada,Wrist Rest,Accessories,2,16.0,32.0
+457,Maria Santos,Brazil,Wrist Rest,Accessories,2,16.0,32.0
+349,Carlos Mendez,Mexico,Wrist Rest,Accessories,2,16.0,32.0
+40,Pedro Oliveira,Brazil,Wrist Rest,Accessories,2,16.0,32.0
+289,Bruno Silva,Brazil,Wrist Rest,Accessories,2,16.0,32.0
+114,Vera Nowak,Germany,Wireless Mouse,Electronics,1,29.99,29.99
+353,Pedro Oliveira,Brazil,Wireless Mouse,Electronics,1,29.99,29.99
+256,Umar Patel,Canada,Wireless Mouse,Electronics,1,29.99,29.99
+3,Bruno Silva,Brazil,Wireless Mouse,Electronics,1,29.99,29.99
+488,Carlos Mendez,Mexico,Screen Cleaner,Accessories,3,9.99,29.97
+238,Diana Chen,Canada,Screen Cleaner,Accessories,3,9.99,29.97
+470,Ximena Lopez,Mexico,Screen Cleaner,Accessories,3,9.99,29.97
+390,Jorge Ramirez,Mexico,Screen Cleaner,Accessories,3,9.99,29.97
+50,William Taylor,USA,Stapler,Office Supplies,5,5.99,29.950000000000003
+168,Nathan Brown,Canada,Phone Holder,Accessories,2,14.5,29.0
+68,Rosa Martinez,Mexico,Phone Holder,Accessories,2,14.5,29.0
+409,Karen Lee,USA,Phone Holder,Accessories,2,14.5,29.0
+75,Vera Nowak,Germany,File Folders (20),Office Supplies,3,9.25,27.75
+432,Tomoko Yamamoto,Japan,File Folders (20),Office Supplies,3,9.25,27.75
+82,Tomoko Yamamoto,Japan,Desk Organizer,Accessories,1,27.5,27.5
+184,Yuki Sato,Japan,Desk Organizer,Accessories,1,27.5,27.5
+471,Karen Lee,USA,Desk Organizer,Accessories,1,27.5,27.5
+442,Umar Patel,Canada,Desk Organizer,Accessories,1,27.5,27.5
+84,William Taylor,USA,Desk Organizer,Accessories,1,27.5,27.5
+320,Jorge Ramirez,Mexico,Desk Organizer,Accessories,1,27.5,27.5
+374,Tomoko Yamamoto,Japan,Desk Organizer,Accessories,1,27.5,27.5
+302,Bruno Silva,Brazil,Desk Organizer,Accessories,1,27.5,27.5
+243,Hiroshi Tanaka,Japan,Desk Organizer,Accessories,1,27.5,27.5
+167,Luis Fernandez,Brazil,Desk Organizer,Accessories,1,27.5,27.5
+219,Umar Patel,Canada,Desk Organizer,Accessories,1,27.5,27.5
+124,Maria Santos,Brazil,Whiteboard Markers,Office Supplies,4,6.75,27.0
+18,Pedro Oliveira,Brazil,Whiteboard Markers,Office Supplies,4,6.75,27.0
+101,Ximena Lopez,Mexico,USB Flash Drive 64GB,Electronics,2,12.99,25.98
+31,Hiroshi Tanaka,Japan,USB Flash Drive 64GB,Electronics,2,12.99,25.98
+35,Umar Patel,Canada,Cable Organizer,Accessories,2,12.99,25.98
+489,Diana Chen,Canada,USB Flash Drive 64GB,Electronics,2,12.99,25.98
+434,Rosa Martinez,Mexico,USB Flash Drive 64GB,Electronics,2,12.99,25.98
+20,Nathan Brown,Canada,USB Flash Drive 64GB,Electronics,2,12.99,25.98
+41,Nathan Brown,Canada,Cable Organizer,Accessories,2,12.99,25.98
+490,William Taylor,USA,USB Flash Drive 64GB,Electronics,2,12.99,25.98
+421,Umar Patel,Canada,USB Flash Drive 64GB,Electronics,2,12.99,25.98
+215,Olivia Smith,USA,Cable Organizer,Accessories,2,12.99,25.98
+127,Bruno Silva,Brazil,Cable Organizer,Accessories,2,12.99,25.98
+129,Nathan Brown,Canada,Cable Organizer,Accessories,2,12.99,25.98
+337,Olivia Smith,USA,Cable Organizer,Accessories,2,12.99,25.98
+418,Isla Murphy,Ireland,Pen Set (10-pack),Office Supplies,3,8.5,25.5
+264,Jorge Ramirez,Mexico,Pen Set (10-pack),Office Supplies,3,8.5,25.5
+29,Quinn Davis,USA,Desk Mat,Accessories,1,24.99,24.99
+30,Diana Chen,Canada,Desk Mat,Accessories,1,24.99,24.99
+493,Maria Santos,Brazil,Desk Mat,Accessories,1,24.99,24.99
+491,Vera Nowak,Germany,Desk Mat,Accessories,1,24.99,24.99
+254,Jorge Ramirez,Mexico,Desk Mat,Accessories,1,24.99,24.99
+423,Karen Lee,USA,Desk Mat,Accessories,1,24.99,24.99
+294,Maria Santos,Brazil,Printer Paper (500),Office Supplies,3,7.99,23.97
+392,Isla Murphy,Ireland,Printer Paper (500),Office Supplies,3,7.99,23.97
+86,Diana Chen,Canada,Stapler,Office Supplies,4,5.99,23.96
+364,Tomoko Yamamoto,Japan,Stapler,Office Supplies,4,5.99,23.96
+179,Quinn Davis,USA,Stapler,Office Supplies,4,5.99,23.96
+476,Ximena Lopez,Mexico,Binder Set,Office Supplies,2,11.0,22.0
+483,Quinn Davis,USA,Desk Lamp,Accessories,1,22.0,22.0
+232,Alice Johnson,USA,Desk Lamp,Accessories,1,22.0,22.0
+456,Nathan Brown,Canada,Binder Set,Office Supplies,2,11.0,22.0
+370,Tomoko Yamamoto,Japan,Desk Lamp,Accessories,1,22.0,22.0
+358,Yuki Sato,Japan,Binder Set,Office Supplies,2,11.0,22.0
+417,Umar Patel,Canada,Binder Set,Office Supplies,2,11.0,22.0
+298,Elena Popov,Germany,Desk Lamp,Accessories,1,22.0,22.0
+44,Gabriela Costa,Brazil,Binder Set,Office Supplies,2,11.0,22.0
+290,Diana Chen,Canada,Binder Set,Office Supplies,2,11.0,22.0
+373,Hiroshi Tanaka,Japan,Desk Lamp,Accessories,1,22.0,22.0
+162,Rosa Martinez,Mexico,Screen Cleaner,Accessories,2,9.99,19.98
+333,Frank Weber,Germany,Screen Cleaner,Accessories,2,9.99,19.98
+475,Ximena Lopez,Mexico,Screen Cleaner,Accessories,2,9.99,19.98
+398,Vera Nowak,Germany,Screen Cleaner,Accessories,2,9.99,19.98
+277,Umar Patel,Canada,Screen Cleaner,Accessories,2,9.99,19.98
+327,William Taylor,USA,Screen Cleaner,Accessories,2,9.99,19.98
+170,Maria Santos,Brazil,File Folders (20),Office Supplies,2,9.25,18.5
+202,Maria Santos,Brazil,File Folders (20),Office Supplies,2,9.25,18.5
+190,Karen Lee,USA,File Folders (20),Office Supplies,2,9.25,18.5
+252,Nathan Brown,Canada,File Folders (20),Office Supplies,2,9.25,18.5
+126,Jorge Ramirez,Mexico,File Folders (20),Office Supplies,2,9.25,18.5
+213,Hiroshi Tanaka,Japan,File Folders (20),Office Supplies,2,9.25,18.5
+6,Nathan Brown,Canada,Mouse Pad XL,Accessories,1,18.0,18.0
+135,Isla Murphy,Ireland,Mouse Pad XL,Accessories,1,18.0,18.0
+142,Gabriela Costa,Brazil,Mouse Pad XL,Accessories,1,18.0,18.0
+116,Olivia Smith,USA,Mouse Pad XL,Accessories,1,18.0,18.0
+372,Diana Chen,Canada,Mouse Pad XL,Accessories,1,18.0,18.0
+375,Ximena Lopez,Mexico,Mouse Pad XL,Accessories,1,18.0,18.0
+205,Pedro Oliveira,Brazil,Highlighter Set,Office Supplies,4,4.5,18.0
+257,Olivia Smith,USA,Mouse Pad XL,Accessories,1,18.0,18.0
+128,Umar Patel,Canada,Mouse Pad XL,Accessories,1,18.0,18.0
+77,Gabriela Costa,Brazil,Highlighter Set,Office Supplies,4,4.5,18.0
+473,Gabriela Costa,Brazil,Mouse Pad XL,Accessories,1,18.0,18.0
+39,Pedro Oliveira,Brazil,Pen Set (10-pack),Office Supplies,2,8.5,17.0
+228,Karen Lee,USA,Sticky Notes,Office Supplies,5,3.25,16.25
+420,Karen Lee,USA,Wrist Rest,Accessories,1,16.0,16.0
+214,Carlos Mendez,Mexico,Wrist Rest,Accessories,1,16.0,16.0
+212,Karen Lee,USA,Wrist Rest,Accessories,1,16.0,16.0
+438,Vera Nowak,Germany,Wrist Rest,Accessories,1,16.0,16.0
+313,Karen Lee,USA,Wrist Rest,Accessories,1,16.0,16.0
+227,Gabriela Costa,Brazil,Printer Paper (500),Office Supplies,2,7.99,15.98
+192,Hiroshi Tanaka,Japan,Printer Paper (500),Office Supplies,2,7.99,15.98
+130,Nathan Brown,Canada,Notebook A5,Office Supplies,3,4.99,14.97
+74,Alice Johnson,USA,Notebook A5,Office Supplies,3,4.99,14.97
+22,Umar Patel,Canada,Notebook A5,Office Supplies,3,4.99,14.97
+160,Bruno Silva,Brazil,Notebook A5,Office Supplies,3,4.99,14.97
+106,Elena Popov,Germany,Phone Holder,Accessories,1,14.5,14.5
+183,Gabriela Costa,Brazil,Phone Holder,Accessories,1,14.5,14.5
+397,Bruno Silva,Brazil,Phone Holder,Accessories,1,14.5,14.5
+467,Tomoko Yamamoto,Japan,Phone Holder,Accessories,1,14.5,14.5
+56,Vera Nowak,Germany,Phone Holder,Accessories,1,14.5,14.5
+104,Carlos Mendez,Mexico,Phone Holder,Accessories,1,14.5,14.5
+386,Elena Popov,Germany,Phone Holder,Accessories,1,14.5,14.5
+161,Olivia Smith,USA,Phone Holder,Accessories,1,14.5,14.5
+485,Hiroshi Tanaka,Japan,Phone Holder,Accessories,1,14.5,14.5
+440,Luis Fernandez,Brazil,Phone Holder,Accessories,1,14.5,14.5
+149,Carlos Mendez,Mexico,Whiteboard Markers,Office Supplies,2,6.75,13.5
+494,Sven Eriksson,Germany,Highlighter Set,Office Supplies,3,4.5,13.5
+299,Rosa Martinez,Mexico,Highlighter Set,Office Supplies,3,4.5,13.5
+311,Bruno Silva,Brazil,Whiteboard Markers,Office Supplies,2,6.75,13.5
+288,Jorge Ramirez,Mexico,Whiteboard Markers,Office Supplies,2,6.75,13.5
+88,Vera Nowak,Germany,Whiteboard Markers,Office Supplies,2,6.75,13.5
+451,Bruno Silva,Brazil,Whiteboard Markers,Office Supplies,2,6.75,13.5
+80,Quinn Davis,USA,Whiteboard Markers,Office Supplies,2,6.75,13.5
+87,Karen Lee,USA,Whiteboard Markers,Office Supplies,2,6.75,13.5
+89,Jorge Ramirez,Mexico,Whiteboard Markers,Office Supplies,2,6.75,13.5
+422,Carlos Mendez,Mexico,Whiteboard Markers,Office Supplies,2,6.75,13.5
+23,Maria Santos,Brazil,Whiteboard Markers,Office Supplies,2,6.75,13.5
+45,Olivia Smith,USA,Sticky Notes,Office Supplies,4,3.25,13.0
+224,Olivia Smith,USA,Sticky Notes,Office Supplies,4,3.25,13.0
+329,Gabriela Costa,Brazil,USB Flash Drive 64GB,Electronics,1,12.99,12.99
+69,William Taylor,USA,USB Flash Drive 64GB,Electronics,1,12.99,12.99
+447,Olivia Smith,USA,Cable Organizer,Accessories,1,12.99,12.99
+251,Rosa Martinez,Mexico,Cable Organizer,Accessories,1,12.99,12.99
+216,Umar Patel,Canada,Cable Organizer,Accessories,1,12.99,12.99
+380,Elena Popov,Germany,USB Flash Drive 64GB,Electronics,1,12.99,12.99
+71,Bruno Silva,Brazil,USB Flash Drive 64GB,Electronics,1,12.99,12.99
+48,Maria Santos,Brazil,USB Flash Drive 64GB,Electronics,1,12.99,12.99
+315,Alice Johnson,USA,USB Flash Drive 64GB,Electronics,1,12.99,12.99
+186,Elena Popov,Germany,Paper Clips (100),Office Supplies,5,2.5,12.5
+34,Yuki Sato,Japan,Stapler,Office Supplies,2,5.99,11.98
+446,Vera Nowak,Germany,Stapler,Office Supplies,2,5.99,11.98
+8,Bruno Silva,Brazil,Stapler,Office Supplies,2,5.99,11.98
+334,Carlos Mendez,Mexico,Stapler,Office Supplies,2,5.99,11.98
+407,Tomoko Yamamoto,Japan,Stapler,Office Supplies,2,5.99,11.98
+145,William Taylor,USA,Binder Set,Office Supplies,1,11.0,11.0
+173,Isla Murphy,Ireland,Binder Set,Office Supplies,1,11.0,11.0
+175,Jorge Ramirez,Mexico,Binder Set,Office Supplies,1,11.0,11.0
+326,Luis Fernandez,Brazil,Binder Set,Office Supplies,1,11.0,11.0
+4,Alice Johnson,USA,Binder Set,Office Supplies,1,11.0,11.0
+335,Frank Weber,Germany,Binder Set,Office Supplies,1,11.0,11.0
+229,Yuki Sato,Japan,Binder Set,Office Supplies,1,11.0,11.0
+113,Tomoko Yamamoto,Japan,Binder Set,Office Supplies,1,11.0,11.0
+33,Pedro Oliveira,Brazil,Binder Set,Office Supplies,1,11.0,11.0
+469,Luis Fernandez,Brazil,Paper Clips (100),Office Supplies,4,2.5,10.0
+427,Vera Nowak,Germany,Paper Clips (100),Office Supplies,4,2.5,10.0
+27,Frank Weber,Germany,Paper Clips (100),Office Supplies,4,2.5,10.0
+21,Quinn Davis,USA,Screen Cleaner,Accessories,1,9.99,9.99
+156,Tomoko Yamamoto,Japan,Screen Cleaner,Accessories,1,9.99,9.99
+182,Rosa Martinez,Mexico,Screen Cleaner,Accessories,1,9.99,9.99
+143,Ximena Lopez,Mexico,Screen Cleaner,Accessories,1,9.99,9.99
+393,Sven Eriksson,Germany,Screen Cleaner,Accessories,1,9.99,9.99
+330,Rosa Martinez,Mexico,Screen Cleaner,Accessories,1,9.99,9.99
+487,Rosa Martinez,Mexico,Screen Cleaner,Accessories,1,9.99,9.99
+96,Maria Santos,Brazil,Screen Cleaner,Accessories,1,9.99,9.99
+47,Hiroshi Tanaka,Japan,Notebook A5,Office Supplies,2,4.99,9.98
+26,Nathan Brown,Canada,Notebook A5,Office Supplies,2,4.99,9.98
+81,Isla Murphy,Ireland,Notebook A5,Office Supplies,2,4.99,9.98
+276,Gabriela Costa,Brazil,Notebook A5,Office Supplies,2,4.99,9.98
+321,Nathan Brown,Canada,Notebook A5,Office Supplies,2,4.99,9.98
+345,Ximena Lopez,Mexico,Notebook A5,Office Supplies,2,4.99,9.98
+19,Elena Popov,Germany,Sticky Notes,Office Supplies,3,3.25,9.75
+445,Ximena Lopez,Mexico,Sticky Notes,Office Supplies,3,3.25,9.75
+348,Elena Popov,Germany,File Folders (20),Office Supplies,1,9.25,9.25
+79,Isla Murphy,Ireland,File Folders (20),Office Supplies,1,9.25,9.25
+11,Hiroshi Tanaka,Japan,File Folders (20),Office Supplies,1,9.25,9.25
+272,Maria Santos,Brazil,File Folders (20),Office Supplies,1,9.25,9.25
+38,Bruno Silva,Brazil,File Folders (20),Office Supplies,1,9.25,9.25
+361,Jorge Ramirez,Mexico,File Folders (20),Office Supplies,1,9.25,9.25
+53,Carlos Mendez,Mexico,File Folders (20),Office Supplies,1,9.25,9.25
+134,Pedro Oliveira,Brazil,File Folders (20),Office Supplies,1,9.25,9.25
+310,Hiroshi Tanaka,Japan,Highlighter Set,Office Supplies,2,4.5,9.0
+125,William Taylor,USA,Highlighter Set,Office Supplies,2,4.5,9.0
+389,Quinn Davis,USA,Highlighter Set,Office Supplies,2,4.5,9.0
+477,Carlos Mendez,Mexico,Highlighter Set,Office Supplies,2,4.5,9.0
+301,Frank Weber,Germany,Highlighter Set,Office Supplies,2,4.5,9.0
+461,Isla Murphy,Ireland,Pen Set (10-pack),Office Supplies,1,8.5,8.5
+136,Quinn Davis,USA,Pen Set (10-pack),Office Supplies,1,8.5,8.5
+28,Tomoko Yamamoto,Japan,Pen Set (10-pack),Office Supplies,1,8.5,8.5
+208,Umar Patel,Canada,Printer Paper (500),Office Supplies,1,7.99,7.99
+57,Vera Nowak,Germany,Printer Paper (500),Office Supplies,1,7.99,7.99
+325,Vera Nowak,Germany,Printer Paper (500),Office Supplies,1,7.99,7.99
+284,Sven Eriksson,Germany,Printer Paper (500),Office Supplies,1,7.99,7.99
+419,Olivia Smith,USA,Printer Paper (500),Office Supplies,1,7.99,7.99
+286,Quinn Davis,USA,Printer Paper (500),Office Supplies,1,7.99,7.99
+177,Jorge Ramirez,Mexico,Paper Clips (100),Office Supplies,3,2.5,7.5
+396,Nathan Brown,Canada,Paper Clips (100),Office Supplies,3,2.5,7.5
+339,Umar Patel,Canada,Whiteboard Markers,Office Supplies,1,6.75,6.75
+458,Jorge Ramirez,Mexico,Whiteboard Markers,Office Supplies,1,6.75,6.75
+371,Luis Fernandez,Brazil,Whiteboard Markers,Office Supplies,1,6.75,6.75
+7,Carlos Mendez,Mexico,Whiteboard Markers,Office Supplies,1,6.75,6.75
+381,Bruno Silva,Brazil,Whiteboard Markers,Office Supplies,1,6.75,6.75
+368,Vera Nowak,Germany,Whiteboard Markers,Office Supplies,1,6.75,6.75
+443,Maria Santos,Brazil,Whiteboard Markers,Office Supplies,1,6.75,6.75
+54,Hiroshi Tanaka,Japan,Whiteboard Markers,Office Supplies,1,6.75,6.75
+204,Vera Nowak,Germany,Whiteboard Markers,Office Supplies,1,6.75,6.75
+198,Elena Popov,Germany,Sticky Notes,Office Supplies,2,3.25,6.5
+93,Yuki Sato,Japan,Sticky Notes,Office Supplies,2,3.25,6.5
+137,Yuki Sato,Japan,Sticky Notes,Office Supplies,2,3.25,6.5
+206,Luis Fernandez,Brazil,Sticky Notes,Office Supplies,2,3.25,6.5
+159,Rosa Martinez,Mexico,Sticky Notes,Office Supplies,2,3.25,6.5
+271,Diana Chen,Canada,Sticky Notes,Office Supplies,2,3.25,6.5
+408,Quinn Davis,USA,Sticky Notes,Office Supplies,2,3.25,6.5
+439,Alice Johnson,USA,Stapler,Office Supplies,1,5.99,5.99
+2,Elena Popov,Germany,Stapler,Office Supplies,1,5.99,5.99
+209,Luis Fernandez,Brazil,Stapler,Office Supplies,1,5.99,5.99
+481,Quinn Davis,USA,Stapler,Office Supplies,1,5.99,5.99
+287,Olivia Smith,USA,Paper Clips (100),Office Supplies,2,2.5,5.0
+235,Luis Fernandez,Brazil,Paper Clips (100),Office Supplies,2,2.5,5.0
+437,Elena Popov,Germany,Paper Clips (100),Office Supplies,2,2.5,5.0
+385,Tomoko Yamamoto,Japan,Paper Clips (100),Office Supplies,2,2.5,5.0
+377,Maria Santos,Brazil,Paper Clips (100),Office Supplies,2,2.5,5.0
+306,Maria Santos,Brazil,Paper Clips (100),Office Supplies,2,2.5,5.0
+322,Carlos Mendez,Mexico,Paper Clips (100),Office Supplies,2,2.5,5.0
+309,Yuki Sato,Japan,Notebook A5,Office Supplies,1,4.99,4.99
+12,Luis Fernandez,Brazil,Notebook A5,Office Supplies,1,4.99,4.99
+115,Olivia Smith,USA,Notebook A5,Office Supplies,1,4.99,4.99
+200,Rosa Martinez,Mexico,Notebook A5,Office Supplies,1,4.99,4.99
+210,Nathan Brown,Canada,Notebook A5,Office Supplies,1,4.99,4.99
+273,Yuki Sato,Japan,Notebook A5,Office Supplies,1,4.99,4.99
+233,Alice Johnson,USA,Notebook A5,Office Supplies,1,4.99,4.99
+360,Jorge Ramirez,Mexico,Notebook A5,Office Supplies,1,4.99,4.99
+388,Karen Lee,USA,Notebook A5,Office Supplies,1,4.99,4.99
+32,Pedro Oliveira,Brazil,Highlighter Set,Office Supplies,1,4.5,4.5
+275,Umar Patel,Canada,Highlighter Set,Office Supplies,1,4.5,4.5
+66,Nathan Brown,Canada,Highlighter Set,Office Supplies,1,4.5,4.5
+120,Gabriela Costa,Brazil,Highlighter Set,Office Supplies,1,4.5,4.5
+211,Isla Murphy,Ireland,Highlighter Set,Office Supplies,1,4.5,4.5
+431,Vera Nowak,Germany,Highlighter Set,Office Supplies,1,4.5,4.5
+394,Vera Nowak,Germany,Sticky Notes,Office Supplies,1,3.25,3.25
+312,Luis Fernandez,Brazil,Sticky Notes,Office Supplies,1,3.25,3.25
+317,Jorge Ramirez,Mexico,Sticky Notes,Office Supplies,1,3.25,3.25
+478,Umar Patel,Canada,Sticky Notes,Office Supplies,1,3.25,3.25
+400,Gabriela Costa,Brazil,Sticky Notes,Office Supplies,1,3.25,3.25
+78,Hiroshi Tanaka,Japan,Sticky Notes,Office Supplies,1,3.25,3.25
+449,Alice Johnson,USA,Sticky Notes,Office Supplies,1,3.25,3.25
+296,Nathan Brown,Canada,Paper Clips (100),Office Supplies,1,2.5,2.5
+454,Vera Nowak,Germany,Paper Clips (100),Office Supplies,1,2.5,2.5
+59,Gabriela Costa,Brazil,Paper Clips (100),Office Supplies,1,2.5,2.5
+61,Umar Patel,Canada,Paper Clips (100),Office Supplies,1,2.5,2.5

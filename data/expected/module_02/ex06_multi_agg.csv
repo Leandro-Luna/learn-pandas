@@ -1,0 +1,4 @@
+category,total_orders,total_quantity,total_revenue,avg_revenue,max_single_order
+Electronics,165,349,26083.07,158.08,999.95
+Accessories,167,340,7548.03,45.2,210.0
+Office Supplies,168,358,2325.0,13.84,44.0

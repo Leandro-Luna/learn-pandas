@@ -20,18 +20,20 @@ console = Console()
 
 MODULE_NAMES = {
     1: "Pandas Basics",
-    2: "Transforms & Aggregations",
-    3: "I/O & File Formats",
-    4: "DuckDB Intro",
-    5: "Delta Tables",
+    2: "Joins, Transforms & Aggregations",
+    3: "Advanced Pandas",
+    4: "I/O & File Formats",
+    5: "DuckDB Intro",
+    6: "Delta Tables",
 }
 
 NOTEBOOK_PATHS = {
     1: "notebooks/01_pandas_basics.ipynb",
     2: "notebooks/02_transforms_joins.ipynb",
-    3: "notebooks/03_io_formats.ipynb",
-    4: "notebooks/04_duckdb_intro.ipynb",
-    5: "notebooks/05_delta_tables.ipynb",
+    3: "notebooks/03_advanced_pandas.ipynb",
+    4: "notebooks/04_io_formats.ipynb",
+    5: "notebooks/05_duckdb_intro.ipynb",
+    6: "notebooks/06_delta_tables.ipynb",
 }
 
 
@@ -91,10 +93,10 @@ def list(module: Optional[int] = typer.Argument(None, help="Module number (1-5)"
 
 
 @app.command()
-def learn(module: int = typer.Argument(..., help="Module number (1-5)")) -> None:
+def learn(module: int = typer.Argument(..., help="Module number (1-6)")) -> None:
     """Show the notebook path for a learning module."""
     if module not in NOTEBOOK_PATHS:
-        console.print(f"[red]Invalid module number: {module}. Use 1-5.[/]")
+        console.print(f"[red]Invalid module number: {module}. Use 1-6.[/]")
         raise typer.Exit(1)
 
     path = NOTEBOOK_PATHS[module]

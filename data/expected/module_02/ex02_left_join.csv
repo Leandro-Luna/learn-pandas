@@ -1,0 +1,26 @@
+customer_id,name,country,order_count,total_quantity
+1,Alice Johnson,USA,17,31
+2,Bruno Silva,Brazil,21,36
+3,Carlos Mendez,Mexico,17,41
+4,Diana Chen,Canada,12,27
+5,Elena Popov,Germany,21,47
+6,Frank Weber,Germany,12,33
+7,Gabriela Costa,Brazil,20,41
+8,Hiroshi Tanaka,Japan,20,42
+9,Isla Murphy,Ireland,22,49
+10,Jorge Ramirez,Mexico,23,49
+11,Karen Lee,USA,15,31
+12,Luis Fernandez,Brazil,27,63
+13,Maria Santos,Brazil,19,40
+14,Nathan Brown,Canada,20,42
+15,Olivia Smith,USA,25,47
+16,Pedro Oliveira,Brazil,17,35
+17,Quinn Davis,USA,18,31
+18,Rosa Martinez,Mexico,28,66
+19,Sven Eriksson,Germany,12,22
+20,Tomoko Yamamoto,Japan,20,43
+21,Umar Patel,Canada,27,49
+22,Vera Nowak,Germany,24,46
+23,William Taylor,USA,17,35
+24,Ximena Lopez,Mexico,20,50
+25,Yuki Sato,Japan,26,51

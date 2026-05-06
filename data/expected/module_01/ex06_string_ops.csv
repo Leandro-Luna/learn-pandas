@@ -1,0 +1,26 @@
+customer_id,name,name_lower,email,email_domain,has_gmail
+1,Alice Johnson,alice johnson,alice@example.com,example.com,False
+2,Bruno Silva,bruno silva,bruno@example.com,example.com,False
+3,Carlos Mendez,carlos mendez,carlos@example.com,example.com,False
+4,Diana Chen,diana chen,diana@example.com,example.com,False
+5,Elena Popov,elena popov,elena@example.com,example.com,False
+6,Frank Weber,frank weber,frank@example.com,example.com,False
+7,Gabriela Costa,gabriela costa,gabriela@example.com,example.com,False
+8,Hiroshi Tanaka,hiroshi tanaka,hiroshi@example.com,example.com,False
+9,Isla Murphy,isla murphy,isla@example.com,example.com,False
+10,Jorge Ramirez,jorge ramirez,jorge@example.com,example.com,False
+11,Karen Lee,karen lee,karen@example.com,example.com,False
+12,Luis Fernandez,luis fernandez,luis@example.com,example.com,False
+13,Maria Santos,maria santos,maria@example.com,example.com,False
+14,Nathan Brown,nathan brown,nathan@example.com,example.com,False
+15,Olivia Smith,olivia smith,olivia@example.com,example.com,False
+16,Pedro Oliveira,pedro oliveira,pedro@example.com,example.com,False
+17,Quinn Davis,quinn davis,quinn@example.com,example.com,False
+18,Rosa Martinez,rosa martinez,rosa@example.com,example.com,False
+19,Sven Eriksson,sven eriksson,sven@example.com,example.com,False
+20,Tomoko Yamamoto,tomoko yamamoto,tomoko@example.com,example.com,False
+21,Umar Patel,umar patel,umar@example.com,example.com,False
+22,Vera Nowak,vera nowak,vera@example.com,example.com,False
+23,William Taylor,william taylor,william@example.com,example.com,False
+24,Ximena Lopez,ximena lopez,ximena@example.com,example.com,False
+25,Yuki Sato,yuki sato,yuki@example.com,example.com,False

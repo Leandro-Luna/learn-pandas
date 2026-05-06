@@ -1,0 +1,31 @@
+product_key,product_id,name,category,price
+1,1,Wireless Mouse,Electronics,29.99
+2,2,Mechanical Keyboard,Electronics,89.99
+3,3,USB-C Hub,Electronics,45.0
+4,4,Monitor Stand,Accessories,35.5
+5,5,Desk Lamp,Accessories,22.0
+6,6,Notebook A5,Office Supplies,4.99
+7,7,Pen Set (10-pack),Office Supplies,8.5
+8,8,Sticky Notes,Office Supplies,3.25
+9,9,Webcam HD,Electronics,59.99
+10,10,Headphones,Electronics,74.99
+11,11,Mouse Pad XL,Accessories,18.0
+12,12,Cable Organizer,Accessories,12.99
+13,13,Whiteboard Markers,Office Supplies,6.75
+14,14,Desk Organizer,Accessories,27.5
+15,15,Laptop Stand,Electronics,55.0
+16,16,Screen Cleaner,Accessories,9.99
+17,17,Paper Clips (100),Office Supplies,2.5
+18,18,Binder Set,Office Supplies,11.0
+19,19,External SSD 1TB,Electronics,109.99
+20,20,Ergonomic Chair Pad,Accessories,42.0
+21,21,Printer Paper (500),Office Supplies,7.99
+22,22,Bluetooth Speaker,Electronics,39.99
+23,23,Phone Holder,Accessories,14.5
+24,24,Stapler,Office Supplies,5.99
+25,25,Drawing Tablet,Electronics,199.99
+26,26,Wrist Rest,Accessories,16.0
+27,27,Highlighter Set,Office Supplies,4.5
+28,28,File Folders (20),Office Supplies,9.25
+29,29,USB Flash Drive 64GB,Electronics,12.99
+30,30,Desk Mat,Accessories,24.99
